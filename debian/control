@@ -1,0 +1,32 @@
+Source: python-posthog
+Section: python
+Priority: optional
+Maintainer: Vítězslav Dvořák <info@vitexsoftware.cz>
+Build-Depends:
+ debhelper-compat (= 13),
+ dh-python,
+ pybuild-plugin-pyproject,
+ python3-all,
+ python3-setuptools,
+Standards-Version: 4.7.0
+Homepage: https://github.com/PostHog/posthog-python
+Vcs-Git: https://github.com/Vitexus/python-posthog.git
+Vcs-Browser: https://github.com/Vitexus/python-posthog
+Rules-Requires-Root: no
+
+Package: python3-posthog
+Architecture: all
+Depends:
+ ${misc:Depends},
+ ${python3:Depends},
+ python3-backoff,
+ python3-dateutil,
+ python3-distro,
+ python3-requests,
+ python3-six,
+ python3-typing-extensions,
+Description: PostHog analytics client for Python
+ PostHog's Python client captures product analytics events and feature-flag
+ data through the PostHog HTTP API.
+ .
+ This package provides the Python 3 library.

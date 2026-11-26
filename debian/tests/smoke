@@ -1,0 +1,3 @@
+#!/bin/sh
+set -e
+python3 -c "import posthog; assert posthog.__version__ == '6.0.0'"
